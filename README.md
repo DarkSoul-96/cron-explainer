@@ -1,5 +1,7 @@
 # cron-explainer — understand any cron schedule in seconds, EN/AR
 
+[![CI](https://github.com/DarkSoul-96/cron-explainer/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/cron-explainer/actions/workflows/ci.yml)
+
 **Paste a cron expression, get a plain-language explanation in English and Arabic — offline, no dependencies.**
 **الصق تعبير cron وخد شرحه بلغة بسيطة بالإنجليزية والعربية — أوفلاين ومن غير أي مكتبات.**
 
